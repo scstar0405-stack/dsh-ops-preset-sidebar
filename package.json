@@ -1,0 +1,36 @@
+{
+  "name": "dsh-ops-preset/sidebar",
+  "version": "0.1.0-rc1",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js"
+  },
+  "description": "dsh-ops-preset 伴生侧边栏：ops 模式严格门控的只读状态面板（Spike S2：真实 CPU/内存/磁盘/负载遥测，ops 严格门控）",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-ops-preset",
+    "sidebar",
+    "read-only"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "docs",
+    "tools",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md"
+  ]
+}

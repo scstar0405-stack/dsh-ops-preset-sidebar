@@ -1,0 +1,15 @@
+# 挂载模板（不自动应用）
+#
+# 本包**不能**作为依赖安装：包名 `dsh-ops-preset/sidebar` 含 "/" 但不是 @scope 形式，
+# pnpm 11.x 直接拒绝：
+#   ERR_PNPM_BAD_PACKAGE_JSON: Invalid name: "dsh-ops-preset/sidebar"
+# 因此 loader row 只能用 file URL（可解析、可热更、删行即卸载）。
+#
+# 用法（三选一）：
+#   1) 推荐：在仓库根目录跑 `tools\install-sidebar.ps1`
+#      脚本按自身位置算出 file URL、自动备份、幂等写入（已挂载且一致则 NOOP）；
+#   2) 手动：把下面两行合并进 <DSH_HOME>\profiles\<profile>\cordis.patch.yml 末尾，
+#      把 <PLUGIN_DIR> 换成本仓库绝对路径（正斜杠），合并前先复制一份 .bak-<时间戳>；
+#   3) 卸载：删掉这两行，或跑 `tools\install-sidebar.ps1 -Remove`。
+- id: ops-sidebar
+  name: 'file:///<PLUGIN_DIR>/index.js'

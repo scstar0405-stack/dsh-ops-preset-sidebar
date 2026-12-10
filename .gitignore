@@ -1,0 +1,32 @@
+# 依赖与缓存
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# 临时运行态 / 探针产物
+*.log
+*.tmp
+.dsh/
+.verify-home/
+probe-*.json
+probe-*.txt
+
+# 本地冷备 / 归档 / 回滚产物（不入库）
+*.zip
+*.7z
+*.tgz
+*.tar.gz
+*.sha256.txt
+*.bak
+*.bak.*
+*.bak-*
+reports/
+archive/
+
+# 编辑器与系统噪音
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
