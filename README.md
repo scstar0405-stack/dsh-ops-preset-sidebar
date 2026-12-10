@@ -1,5 +1,10 @@
 # dsh-ops-preset/sidebar
 
+[![version](https://img.shields.io/badge/version-0.1.0--rc1-blue)](CHANGELOG.md)
+[![license](https://img.shields.io/badge/license-MIT-green)](https://github.com/scstar0405-stack/dsh-ops-preset/blob/main/LICENSE)
+[![platform](https://img.shields.io/badge/platform-DSH%20web-4B32C3)](#)
+[![read-only](https://img.shields.io/badge/panel-read--only-2ea44f)](#)
+
 面向 `dsh-ops-preset`（`ops` 模式）的伴生侧边栏子插件，**Spike S1/S2**。
 只做一件事：在 `ops` 会话里给一块**纯只读**的实时状态面板（CPU / 内存 / 磁盘 / 负载 + 会话与门控）；非 `ops` 会话完全静默。
 
@@ -54,6 +59,19 @@ sessions.byId[sessionId].projectionValues.agentPreset === 'ops'
   跳过 `N/A`；时间戳缺失/回退/间隔 <400ms 或 >15s 的相邻对不参与。
 - **切换控件**：面板顶部三档分段按钮，组件态（不写 `localStorage`），切换即重取。
 - **自检**：223/223 PASS（含灌 200 点的动态探针）。
+
+## 获取
+
+```powershell
+# 本仓库（侧边栏胶囊，独立仓库）
+git clone https://github.com/scstar0405-stack/dsh-ops-preset-sidebar.git
+cd dsh-ops-preset-sidebar
+
+# 配套主预设（独立仓库，ops 模式与运维能力的来源）
+git clone https://github.com/scstar0405-stack/dsh-ops-preset.git
+```
+
+两仓**独立克隆**，不使用 submodule：主预设单独安装即具备全部运维能力，胶囊只是可选的可视化件；本仓库也不应被嵌进主预设仓库当子模块 —— 同一插件两个加载来源会重复挂载。
 
 ## 安装 / 卸载 / 恢复（0.1.0-rc1）
 
@@ -182,3 +200,7 @@ loader 对已加载的 bundle 有缓存（`comboUrl` 带 rev，同 rev 直接命
 ## 版本规则
 
 `0.1.0-alpha.<N>` 迭代；转正形态 `0.1.0`（或 `0.2.0`）。不使用 `rc` / `beta` 通道。
+
+## 许可
+
+本仓库以 MIT 发布，许可全文见主预设仓库的 [`LICENSE`](https://github.com/scstar0405-stack/dsh-ops-preset/blob/main/LICENSE)（两仓独立、同一许可证，不通过 submodule 关联）。
