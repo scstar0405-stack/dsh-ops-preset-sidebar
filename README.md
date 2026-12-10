@@ -1,6 +1,7 @@
 # dsh-ops-preset/sidebar
 
-[![version](https://img.shields.io/badge/version-0.1.0--rc1-blue)](CHANGELOG.md)
+[![release](https://img.shields.io/github/v/release/scstar0405-stack/dsh-ops-preset-sidebar?include_prereleases&label=release)](https://github.com/scstar0405-stack/dsh-ops-preset-sidebar/releases)
+[![changelog](https://img.shields.io/badge/changelog-CHANGELOG.md-lightgrey)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-green)](https://github.com/scstar0405-stack/dsh-ops-preset/blob/main/LICENSE)
 [![platform](https://img.shields.io/badge/platform-DSH%20web-4B32C3)](#)
 [![read-only](https://img.shields.io/badge/panel-read--only-2ea44f)](#)
